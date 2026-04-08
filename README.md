@@ -110,4 +110,4 @@ This project demonstrates the implementation of an Android application using Jav
 
 ## Additional Resources
 
-Code screenshots have been attached as a PDF document for reference.
+Code output screenshots have been attached as a PDF document for reference.
